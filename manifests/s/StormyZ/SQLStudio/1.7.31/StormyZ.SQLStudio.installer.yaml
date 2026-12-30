@@ -1,0 +1,14 @@
+PackageIdentifier: StormyZ.SQLStudio
+PackageVersion: 1.7.31
+InstallerType: portable
+InstallModes:
+  - interactive
+  - silent
+  - silentWithProgress
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://sql.stormyz.cn/download/SQLStudio-1.7.31.exe
+    InstallerSha256: 91FB05AED4F074751EF0F49259191F2CD75BDD26B7A7BD390949F682F371B8A7
+    InstallerType: portable
+ManifestType: installer
+ManifestVersion: 1.6.0
