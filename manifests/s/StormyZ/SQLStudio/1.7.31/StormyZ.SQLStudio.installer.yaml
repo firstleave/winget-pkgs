@@ -1,6 +1,8 @@
 PackageIdentifier: StormyZ.SQLStudio
 PackageVersion: 1.7.31
 InstallerType: portable
+Commands:
+- sqlstudio
 InstallModes:
   - interactive
   - silent
